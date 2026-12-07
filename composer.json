@@ -34,7 +34,7 @@
   "require-dev": {
     "captainhook/captainhook": "*",
     "captainhook/plugin-composer": "^5.3",
-    "cyclonedx/cyclonedx-php-composer": "^6.1",
+    "cyclonedx/cyclonedx-php-composer": "^6.1 || ^7.0",
     "deptrac/deptrac": "^4.5",
     "ekino/phpstan-banned-code": "^3.0",
     "friendsofphp/php-cs-fixer": "^3.91",
